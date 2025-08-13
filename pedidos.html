@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Padaraia do Bairro - Pedidos</title>
+  </head>
+  <body>
+    <h1>Padaria do Bairro - Pedidos</h1>
+    <a href="index.html">Voltar ao Início</a>
+
+    <h2>Formulário de Pedidos Especiais</h2>
+
+    <form action="#" method="post">
+      <fieldset>
+        <legend>📝Dados do Cliente:</legend>
+
+        <label for="nomeCompleto">Nome completo:</label>
+        <input
+          type="text"
+          id="nomeCompleto"
+          name="nomeCompleto"
+          required
+          placeholder="Digite seu nome completo"
+        />
+        <br />
+
+        <label for="emailCliente">E-mail:</label>
+        <input
+          type="email"
+          name="emailCliente"
+          id="emailCliente"
+          required
+          placeholder="Digite seu e-mail"
+        />
+        <br />
+
+        <label for="telefoneCliente">Telefone:</label>
+        <input
+          type="tel"
+          name="telefoneCliente"
+          id="telefoneCliente"
+          required
+          placeholder="(XX) XXXXX-XXXX"
+          pattern="\(\d{2}\) \d{5}-\d{4}"
+        />
+        <br />
+      </fieldset>
+
+      <fieldset>
+        <legend>Detalhes do Pedido:</legend>
+
+        <div class="tipoDeProduto">
+          <label for="tipoDeProduto">🍰 Tipo de produto:</label>
+          <br />
+          <label for="bolo">
+            <input type="radio" id="bolo" name="tipoDeProduto" value="bolo" />
+            Bolo
+          </label>
+          <label for="torta">
+            <input type="radio" name="tipoDeProduto" id="torta" value="torta" />
+            Torta
+          </label>
+          <label for="salgados">
+            <input
+              type="radio"
+              name="tipoDeProduto"
+              id="salgados"
+              value="salgados"
+            />
+            Salgados
+          </label>
+        </div>
+        <hr />
+
+        <div class="saborErecheio">
+          <label for="sabor/recheios">🎂 Sabor/Recheio:</label>
+          <select name="sabor/recheios" id="sabor/recheios">
+            <option value="" disabled selected>
+              Selecione um sabor/recheio
+            </option>
+            <option value="chocolate">🍫Chocolate</option>
+            <option value="morango">🍓Morango</option>
+            <option value="baunilha">🍦Baunilha</option>
+          </select>
+        </div>
+        <hr />
+
+        <div class="tamanho">
+          <label for="tamanho">📏 Tamanho:</label>
+          <br />
+          <label for="pequeno">
+            <input type="radio" id="pequeno" name="tamanho" value="pequeno" />
+            Pequeno
+          </label>
+          <label for="medio">
+            <input type="radio" name="tamanho" id="medio" value="medio" />
+            Médio
+          </label>
+          <label for="grande">
+            <input type="radio" name="tamanho" id="grande" value="grande" />
+            Grande
+          </label>
+        </div>
+        <hr />
+
+        <div class="dataEntrega">
+          <label for="dataEntrega">📅 Data de Entrega:</label>
+          <input type="date" id="dataEntrega" name="dataEntrega" required />
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>📦 Informações Adicionais:</legend>
+
+        <div class="orcamento">
+          <label for="orcamento">💵 Orçamento máximo:</label>
+          <input
+            type="number"
+            id="orcamento"
+            name="orcamento"
+            placeholder="Digite seu orçamento máximo"
+          />
+        </div>
+
+        <hr />
+
+        <div class="observacoes">
+          <label for="observacoes">📝 Observações especiais:</label>
+          <br />
+          <textarea
+            id="observacoes"
+            name="observacoes"
+            rows="8"
+            cols="40"
+            placeholder="Digite suas observações aqui..."
+          ></textarea>
+        </div>
+      </fieldset>
+
+      <div class="buttons">
+        <input type="submit" value="Enviar Pedido" />
+        <input type="reset" value="Limpar" />
+      </div>
+    </form>
+  </body>
+</html>

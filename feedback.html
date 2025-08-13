@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Padaraia do Bairro - Feedback</title>
+  </head>
+  <body>
+    <header>
+      <h1>Padaria do Bairro - Feedbback</h1>
+      <a href="index.html">Voltar ao Início</a>
+      <h2>📝💬 Formulário de Feedback</h2>
+      <p>
+        Preencha os campos obrigatórios (<abbr title="Obrigatório">*</abbr>) e
+        envie sua mensagem.
+      </p>
+    </header>
+
+    <main>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>📝 Seu Feedback é Muito Importante para Nós!</legend>
+          <fieldset>
+            <legend>📋 Informações de Contato</legend>
+            <div class="nome">
+              <label for="nome">👤 Nome:</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Digite seu nome"
+              />
+            </div>
+            <div class="email">
+              <label for="email">📧 E-mail:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Digite seu e-mail"
+              />
+            </div>
+          </fieldset>
+          <br />
+          <fieldset>
+            <legend>🛍️ Produtos e Serviços</legend>
+            <div class="produtosEservicos">
+              <label for="produtosEservicos">
+               <abbr title="Obrigatório">*</abbr> Selecione um produto ou serviço:</label
+              >
+              <select name="produtosEservicos" id="produtosEservicos" required>
+                <option disabled selected>🥖🍰🥐👥🏠💲</option>
+                <option value="paesTradicionais">🥖 Pães tradicionais</option>
+                <option value="docesEbolos">🍰 Doces e bolos</option>
+                <option value="salgados">🥐 Salgados</option>
+                <option value="atendimento">👥 Atendimento</option>
+                <option value="ambiente">🏠 Ambiente</option>
+                <option value="precos">💲 Preços</option>
+              </select>
+            </div>
+            <br />
+            <div class="avaliacao">
+              <label for="avaliacao"> Avaliação Geral:</label>
+              <label for="excelente"
+                >🌟 Excelente
+                <input
+                  type="radio"
+                  id="excelente"
+                  name="avaliacao"
+                  value="excelente"
+                />
+              </label>
+              <label for="bom"
+                >👍 Bom
+                <input type="radio" id="bom" name="avaliacao" value="bom" />
+              </label>
+              <label for="regular"
+                >😐 Regular
+                <input
+                  type="radio"
+                  id="regular"
+                  name="avaliacao"
+                  value="regular"
+                />
+              </label>
+              <label for="ruim"
+                >👎 Ruim
+                <input type="radio" id="ruim" name="avaliacao" value="ruim" />
+              </label>
+            </div>
+            <br />
+            <div class="comentarios">
+              <label for="comentarios">️️️✍ Comentários Adicionais:</label>
+              <br />
+              <textarea
+                id="comentarios"
+                name="comentarios"
+                rows="4"
+                placeholder="Digite seus comentários aqui..."
+              ></textarea>
+              <br />
+              <hr />
+
+              <label for="checkRecomenda">
+                <input
+                  type="checkbox"
+                  id="checkRecomenda"
+                  name="checkRecomenda"
+                />
+                👍 Recomendaria para amigos?
+              </label>
+              <label for="checkAutoriza">
+                <input
+                  type="checkbox"
+                  id="checkAutoriza"
+                  name="checkAutoriza"
+                />
+                📰 Autoriza publicação do depoimento?
+              </label>
+            </div>
+          </fieldset>
+        </fieldset>
+
+        <br />
+        <div class="buttons">
+            <input type="submit" value="Enviar Feedback" />
+            <input type="reset" value="Limpar">
+        </div>
+      </form>
+    </main>
+
+    <footer>
+      <p>
+        <small
+          >Campos marcados com <abbr title="Obrigatório">*</abbr> são
+          obrigatórios.
+        </small>
+      </p>
+    </footer>
+  </body>
+</html>
